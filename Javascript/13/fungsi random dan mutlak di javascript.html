@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fungsi Random dan Mutlak di JavaScript</title>
+</head>
+<body>
+    <h2>Fungsi Random dan Mutlak di JavaScript</h2>
+
+    <script>
+        // --- Fungsi Random ---
+        // Menghasilkan angka acak antara 0 dan 1
+        let randomAngka = Math.random();
+        document.write(`Angka acak antara 0 dan 1: ${randomAngka} <br>`);
+
+        // Menghasilkan angka acak antara 1 dan 100
+        let random1to100 = Math.floor(Math.random() * 100) + 1;
+        document.write(`Angka acak antara 1 dan 100: ${random1to100} <br><br>`);
+
+        // --- Fungsi Mutlak ---
+        let angkaNegatif = -25;
+        let angkaPositif = Math.abs(angkaNegatif);
+        document.write(`Nilai mutlak dari ${angkaNegatif} adalah ${angkaPositif} <br>`);
+
+        // Contoh lain
+        let hasilSelisih = Math.abs(10 - 25);
+        document.write(`Nilai mutlak dari selisih 10 - 25 = ${hasilSelisih}`);
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fungsi Logaritma, Pangkat, dan Eksponensial</title>
+</head>
+<body>
+    <h2>Fungsi Logaritma, Pangkat, dan Eksponensial di JavaScript</h2>
+
+    <script>
+        // Nilai awal
+        let angka = 8;
+        let pangkat = 3;
+
+        // Fungsi Pangkat (x^y)
+        let hasilPangkat = Math.pow(angka, pangkat);
+        document.write(`Hasil dari ${angka} pangkat ${pangkat} = ${hasilPangkat} <br>`);
+
+        // Fungsi Eksponensial (e^x)
+        let nilaiEksponensial = Math.exp(angka);
+        document.write(`Nilai eksponensial dari ${angka} (e^${angka}) = ${nilaiEksponensial} <br>`);
+
+        // Fungsi Logaritma Natural (ln)
+        let logNatural = Math.log(angka);
+        document.write(`Logaritma natural (ln) dari ${angka} = ${logNatural} <br>`);
+
+        // Fungsi Logaritma basis 10
+        let logBasis10 = Math.log10(angka);
+        document.write(`Logaritma basis 10 dari ${angka} = ${logBasis10} <br>`);
+
+        // Fungsi Logaritma basis 2
+        let logBasis2 = Math.log2(angka);
+        document.write(`Logaritma basis 2 dari ${angka} = ${logBasis2}`);
+    </script>
+</body>
+</html>
